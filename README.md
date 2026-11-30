@@ -12,6 +12,22 @@ Discover and watch the latest cybersecurity conference talks. This repository is
 - **Country guides** — Local security conference scenes by country.
 - **By year** — Browse past and recent events by year.
 
+- **Series** — Every conference series grouped by type, with a badge showing what kind of event it is.
+
+## Conference types
+
+Each conference series on the [website](https://awesomecybersecurityconferences.com/series) carries a badge that tells you what kind of event it is.
+
+| Badge | What it means | Browse |
+|---|---|---|
+| **X** | Academic security or adjacent research venue with peer-reviewed or research-first talks, including major security conferences and academic AI venues. | [X series](https://awesomecybersecurityconferences.com/series?badge=X+Tier) |
+| **S** | Flagship cybersecurity conference with globally recognized technical value, strong reputation, and consistently high-signal content. | [S series](https://awesomecybersecurityconferences.com/series?badge=S+Tier) |
+| **A** | Elite technical conference with strong specialist content, respected speakers, and high-value talks in focused security domains. | [A series](https://awesomecybersecurityconferences.com/series?badge=A+Tier) |
+| **B** | Strong cybersecurity conference with practical talks, active practitioner value, and solid technical content. | [B series](https://awesomecybersecurityconferences.com/series?badge=B+Tier) |
+| **C** | Community, niche, or emerging cybersecurity event with relevant talks and useful specialist or regional perspective. | [C series](https://awesomecybersecurityconferences.com/series?badge=C+Tier) |
+| **Adjacent** | Security-related event that adds useful context from nearby areas such as identity, standards, privacy, open source, or developer ecosystems. | [Adjacent series](https://awesomecybersecurityconferences.com/series?badge=Adjacent) |
+| **Broad / Vendor** | Industry, vendor, executive, policy, or strategy-focused event that helps track market direction, leadership views, and broader security themes. | [Broad / Vendor series](https://awesomecybersecurityconferences.com/series?badge=Broad+%2F+Vendor) |
+
 # 2026 Conferences
 
 | Month/Year | Conference | Slides | Video | Twitter/Hashtag | Location | Language | Schedule
