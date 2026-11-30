@@ -1,6 +1,6 @@
 # Awesome Cybersecurity Conferences
 
-**Live site:** [awesomecybersecurityconferences.com](https://awesomecybersecurityconferences.com)
+**Live site:**  [awesomecybersecurityconferences.com](https://awesomecybersecurityconferences.com)
 
 Discover and watch the latest cybersecurity conference talks. This repository is the community-maintained **markdown catalog** of conferences (slides, video, social, location, language, schedule). The same data feeds the searchable web app.
 
